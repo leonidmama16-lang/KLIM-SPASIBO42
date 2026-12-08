@@ -1,1 +1,0 @@
-# KLIM-SPASIBO42
